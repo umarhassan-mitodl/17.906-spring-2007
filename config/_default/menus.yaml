@@ -1,0 +1,17 @@
+leftnav:
+- identifier: 76c73443-6649-dc2e-9fe3-404c663a7e12
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 05e270aa-740c-ea33-3155-62078810dae1
+  name: Readings
+  pageRef: /pages/readings
+  weight: 20
+- identifier: 35f6a46b-0168-5d6f-b721-7aba5629799a
+  name: Lecture Notes
+  pageRef: /pages/lecture-notes
+  weight: 30
+- identifier: b04e0c4f-0843-9ae9-1321-b8336a7e110b
+  name: Exams
+  pageRef: /pages/exams
+  weight: 40
